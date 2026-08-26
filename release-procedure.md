@@ -26,7 +26,7 @@ Wait about 10 seconds after booting is complete, then run:
 ```shell
 killall strace
 git clone --depth=1 https://forge.colobox.com/finnix/finnix-live-build
-finnix-live-build/tools/strace-reorder </var/log/strace-init.trace >squashfs.sort
+finnix-live-build/tools/strace-reorder /var/log/strace-init.trace >squashfs.sort
 ```
 
 `strace-reorder` must be done on the live system as it must be able to examine the root filesystem it was run on, to dereference symlinks, etc.
@@ -58,15 +58,7 @@ EOM
 git add conf.d/90-release.sh
 
 if [ -e /tmp/squashfs.sort ]; then
-    cat >"files/squashfs.${FINNIX_VER?}.${FINNIX_ARCH?}.sort <<"EOM"
-# SPDX-PackageName: finnix-live-build
-# SPDX-PackageSupplier: Ryan Finnie <ryan@finnie.org>
-# SPDX-PackageDownloadLocation: https://forge.colobox.com/finnix/finnix-live-build
-# SPDX-FileCopyrightText: None
-# SPDX-License-Identifier: CC0-1.0
-#
-EOM
-    cat /tmp/squashfs.sort >>files/squashfs.${FINNIX_VER?}.${FINNIX_ARCH?}.sort
+    cp /tmp/squashfs.sort >>files/squashfs.${FINNIX_VER?}.${FINNIX_ARCH?}.sort
     git add files/squashfs.${FINNIX_VER?}.${FINNIX_ARCH?}.sort
 fi
 
