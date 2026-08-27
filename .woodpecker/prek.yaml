@@ -1,7 +1,7 @@
 # SPDX-PackageName: finnix-docs
 # SPDX-PackageSupplier: Ryan Finnie <ryan@finnie.org>
 # SPDX-PackageDownloadLocation: https://forge.colobox.com/finnix/finnix-docs
-# SPDX-FileComment: Woodpecker CI pre-commit workflow
+# SPDX-FileComment: Woodpecker CI prek workflow
 # SPDX-FileCopyrightText: © 2026 Ryan Finnie <ryan@finnie.org>
 # SPDX-License-Identifier: MPL-2.0
 ---
@@ -14,7 +14,7 @@ clone:
   git:
     image: "docker.io/woodpeckerci/plugin-git:latest@sha256:ebde4a4d07e0e24b630082484d192890dd4f6d442d90bf5466f0763860f83652"  # 2026-05-28
 steps:
-  - name: "pre-commit"
+  - name: "prek"
     image: "docker.io/library/python:3.14-trixie@sha256:11591407222400cafc1b2bd03fe09a90988f091fc9ddff4a901f80ceb02b78b3"  # 2026-05-25
     commands: |
       set -x
@@ -34,13 +34,14 @@ steps:
       apt update
       apt -y install shellcheck shfmt curl
 
-      mkdir -p ~/.cache/pre-commit
-      cache_url="http://artifacts.snowman.lan/cache_pre-commit_$${CI_REPO_OWNER}_$${CI_REPO_NAME}_$(uname -m).tar.gz"
-      curl --fail-with-body -H "Authorization: Basic $${ASSETS_AUTH}" "$${cache_url}" | tar -C ~/.cache/pre-commit -zxf - || true
-      python -m pip install pre-commit
-      pre-commit run --show-diff-on-failure --color=always --all-files
-      pre-commit gc
-      tar -C ~/.cache/pre-commit -zcf - . | curl --fail-with-body -T - -H "Authorization: Basic $${ASSETS_AUTH}" "$${cache_url}"
+      mkdir -p ~/.cache/prek
+      cache_url="http://artifacts.snowman.lan/cache_prek_$${CI_REPO_OWNER}_$${CI_REPO_NAME}_$(uname -m).tar.gz"
+      curl --fail-with-body -H "Authorization: Basic $${ASSETS_AUTH}" "$${cache_url}" | tar -C ~/.cache/prek -zxf - || true
+      python -m pip install prek
+      prek --version
+      prek run --show-diff-on-failure --color=always --all-files
+      prek gc
+      tar -C ~/.cache/prek -zcf - . | curl --fail-with-body -T - -H "Authorization: Basic $${ASSETS_AUTH}" "$${cache_url}"
     environment:
       ASSETS_AUTH:
         from_secret: "ASSETS_AUTH"
