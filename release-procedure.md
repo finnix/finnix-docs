@@ -58,7 +58,7 @@ EOM
 git add conf.d/90-release.sh
 
 if [ -e /tmp/squashfs.sort ]; then
-    cp /tmp/squashfs.sort >>files/squashfs.${FINNIX_VER?}.${FINNIX_ARCH?}.sort
+    cp /tmp/squashfs.sort files/squashfs.${FINNIX_VER?}.${FINNIX_ARCH?}.sort
     git add files/squashfs.${FINNIX_VER?}.${FINNIX_ARCH?}.sort
 fi
 
@@ -71,15 +71,15 @@ Grab the build artifacts from object storage.
 
 ### Docker riscv64 build
 
-On `flexo.snowman.lan` (StarFive VisionFive 2):
+On `riscv64-dev.snowman.lan` (riscv64 build):
 
 ```shell
 git fetch origin v${FINNIX_VER?}-rc
 git checkout origin/v${FINNIX_VER?}-rc
 git submodule update
 sudo schroot -c trixie env DOCKER_BUILD="true" ./finnix-live-build
-docker image pull docker.io/library/debian:testing
-docker image build -t docker.io/finnix/finnix:rc-riscv64 build/docker
+sudo docker image pull docker.io/library/debian:testing
+sudo docker image build -t docker.io/finnix/finnix:rc-riscv64 build/docker
 ```
 
 ## Docker RC
@@ -101,7 +101,7 @@ Locally:
 ```shell
 ssh inez.snowman.lan sudo docker image save docker.io/finnix/finnix:rc-amd64 | docker image load
 ssh zapp.snowman.lan sudo docker image save docker.io/finnix/finnix:rc-arm64 | docker image load
-ssh flexo.snowman.lan sudo docker image save docker.io/finnix/finnix:rc-riscv64 | docker image load
+ssh riscv64-dev.snowman.lan sudo docker image save docker.io/finnix/finnix:rc-riscv64 | docker image load
 docker image push docker.io/finnix/finnix:rc-amd64
 docker image push docker.io/finnix/finnix:rc-arm64
 docker image push docker.io/finnix/finnix:rc-riscv64
