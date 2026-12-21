@@ -1,0 +1,2455 @@
+{
+    "finnix": {
+        "releases": {
+            "252": {
+                "architectures": {
+                    "amd64": {
+                        "base_os": "Debian testing (2026-12-20)",
+                        "files": {
+                            "finnix-252.iso": {
+                                "checksums": {
+                                    "md5": "2468d760062feed59e7a88b45a7d09f2",
+                                    "sha256": "7c4fb36630b689e7d54c3d46a07d2cd5301fd587b4f58aa08891298cb51c902b",
+                                    "sha512": "687c0b3ea26952517d37874fa02a05c05556b7d854d50790b12f8176bf1a5d69ddb3bba56a5a918017f8d71c184922558da4ddf13923e262aec90782531d5ef5"
+                                },
+                                "signatures": [
+                                    {
+                                        "signature": "-----BEGIN PGP SIGNATURE-----\n\niQJJBAABCgAzFiEEhnJ5uDv46BWiNtOefW+FwENW5sIFAmsoR0QVHGtleW1hc3Rl\nckBmaW5uaXgub3JnAAoJEH1vhcBDVubCpYAQAKFQjBdJ3c7HeXVIqOpM9b9qOFSp\nDCcaTz6P4xVzB6iTSf4+hIfwm6Hx4onA+f4CbrJ+8Px+b6cNltzzG9QhNJSKBMRi\no8kcwzJ7hn9ZGEAQmU+kAaxtXk1ZMZpOC1DwIwM03iAq05ckXwfp0UizrlzMz2H4\nCx4OUEXMJn/yUgQ8WAUoDf6rNN042wQJOy46oQ3eVAp7gda5vFhT9rLXcm9BJLeA\n5c25nbK6nYUl9RCca9jpOUMouk7kyTXWGVTAaI7TDd53VdmFUi2Bk3JIuEddFcIB\nt1Yh9biP9v82fxSqHsTXna59K4x7Hsq6S7PVII5p0zJZ2m7EN7J1f+hCfY/w1DvQ\nV5AZ81cdlNufLuu+AdI1xRFb4kAfjykuSFGGe+eOLxTmd+2XEGGoN+XrJA/j2hgC\nd9ZkaAoWCAVzvNG9uqsr5Ad2uNGMTKORbJJ1Wssv/clXfVgFULtacdaj8eBtU+9T\nGD2rbYJMR7jn7N48VE+q1JnilPF6ARi6S5paKLjTHvynLff2UjjzAmfFyL5gKt5O\nx64sMBjP+vh2GV24g0wiTpngFvoFeADo2nKJaNGK1dR+PeRDNTU/KhYfhGhKXp87\ndWDPrLS+wRnMzBB6qKjIs27RC/fAM8eBwD7OzJFANBP49lhpvFDN8Sv8KMKTpElS\nXEpARsqRJKPoR9sr\n=L5BH\n-----END PGP SIGNATURE-----",
+                                        "type": "openpgp"
+                                    },
+                                    {
+                                        "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAglATDkQl4v6UdL0OryJTy+BWBTp\nUBv6xWyK1BTy0eXfwAAAAEZmlsZQAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx\nOQAAAEDXyg24ovs0eC76D+WYN96RKf8uFcsmOmQ0VDdVXs9+Tb6hUARFNPZQADgfx+RDa6\nMPNWwzg93DV2ZvrC+yhnoH\n-----END SSH SIGNATURE-----",
+                                        "type": "ssh"
+                                    }
+                                ],
+                                "size": 678428672
+                            }
+                        },
+                        "kernel": "Linux 7.3 (Debian 7.3.9-1)",
+                        "packages": {
+                            "2048": {
+                                "type": "dpkg",
+                                "version": "1.0.3-1"
+                            },
+                            "2ping": {
+                                "type": "dpkg",
+                                "version": "4.5-2"
+                            },
+                            "7zip": {
+                                "type": "dpkg",
+                                "version": "26.06+dfsg-1"
+                            },
+                            "acpi": {
+                                "type": "dpkg",
+                                "version": "1.8-1"
+                            },
+                            "adduser": {
+                                "type": "dpkg",
+                                "version": "3.159"
+                            },
+                            "aespipe": {
+                                "type": "dpkg",
+                                "version": "2.4j-2"
+                            },
+                            "amd64-microcode": {
+                                "type": "dpkg",
+                                "version": "3.20261118.1"
+                            },
+                            "apg": {
+                                "type": "dpkg",
+                                "version": "2.2.3.dfsg.1-8"
+                            },
+                            "apt": {
+                                "type": "dpkg",
+                                "version": "3.3.9"
+                            },
+                            "apt-utils": {
+                                "type": "dpkg",
+                                "version": "3.3.9"
+                            },
+                            "arj": {
+                                "type": "dpkg",
+                                "version": "3.10.22-29"
+                            },
+                            "arping": {
+                                "type": "dpkg",
+                                "version": "2.29-1"
+                            },
+                            "arpwatch": {
+                                "type": "dpkg",
+                                "version": "2.1a15-11"
+                            },
+                            "at": {
+                                "type": "dpkg",
+                                "version": "3.2.5-2.2"
+                            },
+                            "atmel-firmware": {
+                                "type": "dpkg",
+                                "version": "1.3-7.1"
+                            },
+                            "attr": {
+                                "type": "dpkg",
+                                "version": "1:2.6.0-1"
+                            },
+                            "base-files": {
+                                "type": "dpkg",
+                                "version": "14.2"
+                            },
+                            "base-passwd": {
+                                "type": "dpkg",
+                                "version": "3.6.8"
+                            },
+                            "bash": {
+                                "type": "dpkg",
+                                "version": "5.3-4+b1"
+                            },
+                            "bash-completion": {
+                                "type": "dpkg",
+                                "version": "1:2.16.0-8"
+                            },
+                            "bc": {
+                                "type": "dpkg",
+                                "version": "1.07.1-4"
+                            },
+                            "bcache-tools": {
+                                "type": "dpkg",
+                                "version": "1.0.8-5"
+                            },
+                            "bind9-dnsutils": {
+                                "type": "dpkg",
+                                "version": "1:9.20.31-1"
+                            },
+                            "bind9-host": {
+                                "type": "dpkg",
+                                "version": "1:9.20.31-1"
+                            },
+                            "bind9-libs": {
+                                "type": "dpkg",
+                                "version": "1:9.20.31-1"
+                            },
+                            "bonnie++": {
+                                "type": "dpkg",
+                                "version": "2.00a+nmu3"
+                            },
+                            "bridge-utils": {
+                                "type": "dpkg",
+                                "version": "1.7.1-4+b1"
+                            },
+                            "bsdextrautils": {
+                                "type": "dpkg",
+                                "version": "2.42.4-1"
+                            },
+                            "bsdutils": {
+                                "type": "dpkg",
+                                "version": "1:2.42.4-1"
+                            },
+                            "btrfs-progs": {
+                                "type": "dpkg",
+                                "version": "7.3-1"
+                            },
+                            "buffer": {
+                                "type": "dpkg",
+                                "version": "1.19-12.1"
+                            },
+                            "busybox": {
+                                "type": "dpkg",
+                                "version": "1:1.38.0-3+b2"
+                            },
+                            "bzip2": {
+                                "type": "dpkg",
+                                "version": "1.0.8-7"
+                            },
+                            "ca-certificates": {
+                                "type": "dpkg",
+                                "version": "20261130"
+                            },
+                            "cabextract": {
+                                "type": "dpkg",
+                                "version": "1.11-2"
+                            },
+                            "cdpr": {
+                                "type": "dpkg",
+                                "version": "2.4-3+b1"
+                            },
+                            "chntpw": {
+                                "type": "dpkg",
+                                "version": "140201-1.3"
+                            },
+                            "cifs-utils": {
+                                "type": "dpkg",
+                                "version": "2:7.9-1"
+                            },
+                            "cmospwd": {
+                                "type": "dpkg",
+                                "version": "5.0+dfsg-3"
+                            },
+                            "console-data": {
+                                "type": "dpkg",
+                                "version": "2:1.12-13"
+                            },
+                            "console-setup": {
+                                "type": "dpkg",
+                                "version": "1.250"
+                            },
+                            "console-setup-linux": {
+                                "type": "dpkg",
+                                "version": "1.250"
+                            },
+                            "coreutils": {
+                                "type": "dpkg",
+                                "version": "9.12-0.3"
+                            },
+                            "cpio": {
+                                "type": "dpkg",
+                                "version": "2.15+dfsg-3"
+                            },
+                            "cpu-checker": {
+                                "type": "dpkg",
+                                "version": "0.7-1.5"
+                            },
+                            "cpuid": {
+                                "type": "dpkg",
+                                "version": "20260503-1"
+                            },
+                            "cron": {
+                                "type": "dpkg",
+                                "version": "3.0pl1-214"
+                            },
+                            "cron-daemon-common": {
+                                "type": "dpkg",
+                                "version": "3.0pl1-214"
+                            },
+                            "cryptsetup-bin": {
+                                "type": "dpkg",
+                                "version": "2:2.8.9-1"
+                            },
+                            "curl": {
+                                "type": "dpkg",
+                                "version": "8.24.0~rc2-1"
+                            },
+                            "dash": {
+                                "type": "dpkg",
+                                "version": "0.5.12-13"
+                            },
+                            "dbus": {
+                                "type": "dpkg",
+                                "version": "1.16.6-2"
+                            },
+                            "dbus-bin": {
+                                "type": "dpkg",
+                                "version": "1.16.6-2"
+                            },
+                            "dbus-daemon": {
+                                "type": "dpkg",
+                                "version": "1.16.6-2"
+                            },
+                            "dbus-session-bus-common": {
+                                "type": "dpkg",
+                                "version": "1.16.6-2"
+                            },
+                            "dbus-system-bus-common": {
+                                "type": "dpkg",
+                                "version": "1.16.6-2"
+                            },
+                            "dc3dd": {
+                                "type": "dpkg",
+                                "version": "7.3.1-4"
+                            },
+                            "debconf": {
+                                "type": "dpkg",
+                                "version": "1.5.92"
+                            },
+                            "debconf-i18n": {
+                                "type": "dpkg",
+                                "version": "1.5.92"
+                            },
+                            "debian-archive-keyring": {
+                                "type": "dpkg",
+                                "version": "2025.1"
+                            },
+                            "debianutils": {
+                                "type": "dpkg",
+                                "version": "5.24"
+                            },
+                            "debootstrap": {
+                                "type": "dpkg",
+                                "version": "1.0.145"
+                            },
+                            "dhcpcd-base": {
+                                "type": "dpkg",
+                                "version": "1:10.5.3-2"
+                            },
+                            "diffutils": {
+                                "type": "dpkg",
+                                "version": "1:3.12-1"
+                            },
+                            "dirmngr": {
+                                "type": "dpkg",
+                                "version": "2.4.9-9"
+                            },
+                            "distro-info": {
+                                "type": "dpkg",
+                                "version": "1.20"
+                            },
+                            "distro-info-data": {
+                                "type": "dpkg",
+                                "version": "2026.10.12-1"
+                            },
+                            "dmeventd": {
+                                "type": "dpkg",
+                                "version": "2:1.02.205-2+b2"
+                            },
+                            "dmidecode": {
+                                "type": "dpkg",
+                                "version": "3.7-1"
+                            },
+                            "dmsetup": {
+                                "type": "dpkg",
+                                "version": "2:1.02.205-2+b2"
+                            },
+                            "dosfstools": {
+                                "type": "dpkg",
+                                "version": "4.2-1.2"
+                            },
+                            "dpkg": {
+                                "type": "dpkg",
+                                "version": "1.23.12"
+                            },
+                            "dracut-install": {
+                                "type": "dpkg",
+                                "version": "113-6"
+                            },
+                            "dselect": {
+                                "type": "dpkg",
+                                "version": "1.23.12"
+                            },
+                            "dump": {
+                                "type": "dpkg",
+                                "version": "0.4b56-1"
+                            },
+                            "e2fsprogs": {
+                                "type": "dpkg",
+                                "version": "1.47.4-1+b3"
+                            },
+                            "ed": {
+                                "type": "dpkg",
+                                "version": "1.22.5-1"
+                            },
+                            "edid-decode": {
+                                "type": "dpkg",
+                                "version": "0.1~git20220315.cb74358c2896-1.1"
+                            },
+                            "efibootmgr": {
+                                "type": "dpkg",
+                                "version": "18-4.1"
+                            },
+                            "efitools": {
+                                "type": "dpkg",
+                                "version": "1.9.2-6"
+                            },
+                            "efivar": {
+                                "type": "dpkg",
+                                "version": "39-2+b2"
+                            },
+                            "eject": {
+                                "type": "dpkg",
+                                "version": "2.42.4-1"
+                            },
+                            "elinks": {
+                                "type": "dpkg",
+                                "version": "0.19.1-2.1+b2"
+                            },
+                            "elinks-data": {
+                                "type": "dpkg",
+                                "version": "0.19.1-2.1"
+                            },
+                            "etherwake": {
+                                "type": "dpkg",
+                                "version": "1.09-5"
+                            },
+                            "ethtool": {
+                                "type": "dpkg",
+                                "version": "1:7.2-1"
+                            },
+                            "exfat-fuse": {
+                                "type": "dpkg",
+                                "version": "1.4.0-4"
+                            },
+                            "exfatprogs": {
+                                "type": "dpkg",
+                                "version": "1.4.5-1"
+                            },
+                            "f2fs-tools": {
+                                "type": "dpkg",
+                                "version": "1.16.0-2+b2"
+                            },
+                            "fdisk": {
+                                "type": "dpkg",
+                                "version": "2.42.4-1"
+                            },
+                            "fdutils": {
+                                "type": "dpkg",
+                                "version": "5.6-5+b1"
+                            },
+                            "fetchmail": {
+                                "type": "dpkg",
+                                "version": "6.6.10-1"
+                            },
+                            "file": {
+                                "type": "dpkg",
+                                "version": "1:5.47-4"
+                            },
+                            "findutils": {
+                                "type": "dpkg",
+                                "version": "4.11.0-3"
+                            },
+                            "finger": {
+                                "type": "dpkg",
+                                "version": "0.17-17"
+                            },
+                            "firmware-amd-graphics": {
+                                "type": "dpkg",
+                                "version": "20261019-1"
+                            },
+                            "firmware-atheros": {
+                                "type": "dpkg",
+                                "version": "20261019-1"
+                            },
+                            "firmware-bnx2": {
+                                "type": "dpkg",
+                                "version": "20261019-1"
+                            },
+                            "firmware-bnx2x": {
+                                "type": "dpkg",
+                                "version": "20261019-1"
+                            },
+                            "firmware-brcm80211": {
+                                "type": "dpkg",
+                                "version": "20261019-1"
+                            },
+                            "firmware-ipw2x00": {
+                                "type": "dpkg",
+                                "version": "20261019-1"
+                            },
+                            "firmware-iwlwifi": {
+                                "type": "dpkg",
+                                "version": "20261019-1"
+                            },
+                            "firmware-linux": {
+                                "type": "dpkg",
+                                "version": "20261019-1"
+                            },
+                            "firmware-linux-free": {
+                                "type": "dpkg",
+                                "version": "20241210-3"
+                            },
+                            "firmware-linux-nonfree": {
+                                "type": "dpkg",
+                                "version": "20261019-1"
+                            },
+                            "firmware-misc-nonfree": {
+                                "type": "dpkg",
+                                "version": "20261019-1"
+                            },
+                            "firmware-realtek": {
+                                "type": "dpkg",
+                                "version": "20261019-1"
+                            },
+                            "freeipmi-common": {
+                                "type": "dpkg",
+                                "version": "1.6.20-1"
+                            },
+                            "fsarchiver": {
+                                "type": "dpkg",
+                                "version": "0.8.9-3"
+                            },
+                            "fuse2fs": {
+                                "type": "dpkg",
+                                "version": "1.47.4-1+b3"
+                            },
+                            "fuse3": {
+                                "type": "dpkg",
+                                "version": "3.18.3-1"
+                            },
+                            "fuseext2": {
+                                "type": "dpkg",
+                                "version": "1.47.4-1"
+                            },
+                            "fxload": {
+                                "type": "dpkg",
+                                "version": "0.0.20081013-4"
+                            },
+                            "gawk": {
+                                "type": "dpkg",
+                                "version": "1:5.3.2-1"
+                            },
+                            "gcc-17-base": {
+                                "type": "dpkg",
+                                "version": "17-20261212-2"
+                            },
+                            "gddrescue": {
+                                "type": "dpkg",
+                                "version": "1.30-1"
+                            },
+                            "gdisk": {
+                                "type": "dpkg",
+                                "version": "1.0.10-3"
+                            },
+                            "gdu": {
+                                "type": "dpkg",
+                                "version": "5.36.1-1+b1"
+                            },
+                            "genromfs": {
+                                "type": "dpkg",
+                                "version": "0.5.2-4.1"
+                            },
+                            "git": {
+                                "type": "dpkg",
+                                "version": "1:2.53.0-1"
+                            },
+                            "git-man": {
+                                "type": "dpkg",
+                                "version": "1:2.53.0-1"
+                            },
+                            "gnupg": {
+                                "type": "dpkg",
+                                "version": "2.4.9-9"
+                            },
+                            "gnupg-l10n": {
+                                "type": "dpkg",
+                                "version": "2.4.9-9"
+                            },
+                            "gpart": {
+                                "type": "dpkg",
+                                "version": "1:0.3-10"
+                            },
+                            "gpg": {
+                                "type": "dpkg",
+                                "version": "2.4.9-9"
+                            },
+                            "gpg-agent": {
+                                "type": "dpkg",
+                                "version": "2.4.9-9"
+                            },
+                            "gpgconf": {
+                                "type": "dpkg",
+                                "version": "2.4.9-9"
+                            },
+                            "gpgsm": {
+                                "type": "dpkg",
+                                "version": "2.4.9-9"
+                            },
+                            "gpm": {
+                                "type": "dpkg",
+                                "version": "1.20.7-12+b2"
+                            },
+                            "grep": {
+                                "type": "dpkg",
+                                "version": "3.12-1"
+                            },
+                            "grepcidr": {
+                                "type": "dpkg",
+                                "version": "2.0-2.1"
+                            },
+                            "groff-base": {
+                                "type": "dpkg",
+                                "version": "1.25.0-3"
+                            },
+                            "gzip": {
+                                "type": "dpkg",
+                                "version": "1.14-1"
+                            },
+                            "hdparm": {
+                                "type": "dpkg",
+                                "version": "9.65+ds-1.1"
+                            },
+                            "hexedit": {
+                                "type": "dpkg",
+                                "version": "1.6-2"
+                            },
+                            "hfsutils": {
+                                "type": "dpkg",
+                                "version": "3.2.6-16"
+                            },
+                            "hostname": {
+                                "type": "dpkg",
+                                "version": "3.25"
+                            },
+                            "htop": {
+                                "type": "dpkg",
+                                "version": "3.5.3-1"
+                            },
+                            "iftop": {
+                                "type": "dpkg",
+                                "version": "1.0~pre4-10"
+                            },
+                            "inetutils-telnet": {
+                                "type": "dpkg",
+                                "version": "2:2.8-4"
+                            },
+                            "init": {
+                                "type": "dpkg",
+                                "version": "1.69+nmu3"
+                            },
+                            "init-system-helpers": {
+                                "type": "dpkg",
+                                "version": "1.69+nmu3"
+                            },
+                            "initramfs-tools": {
+                                "type": "dpkg",
+                                "version": "0.151"
+                            },
+                            "initramfs-tools-bin": {
+                                "type": "dpkg",
+                                "version": "0.151"
+                            },
+                            "initramfs-tools-core": {
+                                "type": "dpkg",
+                                "version": "0.151"
+                            },
+                            "intel-microcode": {
+                                "type": "dpkg",
+                                "version": "3.20261110.1"
+                            },
+                            "inxi": {
+                                "type": "dpkg",
+                                "version": "3.3.41-1-1"
+                            },
+                            "iotop": {
+                                "type": "dpkg",
+                                "version": "0.6-42-ga14256a-1"
+                            },
+                            "iozone3": {
+                                "type": "dpkg",
+                                "version": "510-1"
+                            },
+                            "ipcalc": {
+                                "type": "dpkg",
+                                "version": "0.51-1"
+                            },
+                            "iperf3": {
+                                "type": "dpkg",
+                                "version": "3.22.1-4"
+                            },
+                            "iperf3-client": {
+                                "type": "dpkg",
+                                "version": "3.22.1-4"
+                            },
+                            "ipmitool": {
+                                "type": "dpkg",
+                                "version": "1.8.19-10.1"
+                            },
+                            "iproute2": {
+                                "type": "dpkg",
+                                "version": "7.3.0-1"
+                            },
+                            "iptables": {
+                                "type": "dpkg",
+                                "version": "1.8.13-1"
+                            },
+                            "iptraf-ng": {
+                                "type": "dpkg",
+                                "version": "1:1.2.2-1"
+                            },
+                            "iputils-ping": {
+                                "type": "dpkg",
+                                "version": "3:20250605-1"
+                            },
+                            "irssi": {
+                                "type": "dpkg",
+                                "version": "1.4.5-1+b8"
+                            },
+                            "isomd5sum": {
+                                "type": "dpkg",
+                                "version": "1:1.2.5-1+b2"
+                            },
+                            "iucode-tool": {
+                                "type": "dpkg",
+                                "version": "2.3.1-3"
+                            },
+                            "iw": {
+                                "type": "dpkg",
+                                "version": "6.17-1"
+                            },
+                            "jfsutils": {
+                                "type": "dpkg",
+                                "version": "1.1.15-7"
+                            },
+                            "joe": {
+                                "type": "dpkg",
+                                "version": "4.8-1"
+                            },
+                            "jove": {
+                                "type": "dpkg",
+                                "version": "4.17.5.5.91.gadb660e+dfsg-1"
+                            },
+                            "kbd": {
+                                "type": "dpkg",
+                                "version": "2.10.0-1+b1"
+                            },
+                            "keyboard-configuration": {
+                                "type": "dpkg",
+                                "version": "1.250"
+                            },
+                            "keyutils": {
+                                "type": "dpkg",
+                                "version": "1.6.3-6+b2"
+                            },
+                            "klibc-utils": {
+                                "type": "dpkg",
+                                "version": "2.0.14-1+b2"
+                            },
+                            "kmod": {
+                                "type": "dpkg",
+                                "version": "34.4-1"
+                            },
+                            "kpartx": {
+                                "type": "dpkg",
+                                "version": "0.15.1-1"
+                            },
+                            "less": {
+                                "type": "dpkg",
+                                "version": "710+really668-1"
+                            },
+                            "lftp": {
+                                "type": "dpkg",
+                                "version": "4.9.3-3"
+                            },
+                            "libacl1": {
+                                "type": "dpkg",
+                                "version": "2.4.0-1"
+                            },
+                            "libaio1t64": {
+                                "type": "dpkg",
+                                "version": "0.3.113-10"
+                            },
+                            "libapparmor1": {
+                                "type": "dpkg",
+                                "version": "5.0.2-8"
+                            },
+                            "libapt-pkg7.0": {
+                                "type": "dpkg",
+                                "version": "3.3.9"
+                            },
+                            "libarchive13t64": {
+                                "type": "dpkg",
+                                "version": "3.8.11-1"
+                            },
+                            "libassuan9": {
+                                "type": "dpkg",
+                                "version": "3.0.2-2+b2"
+                            },
+                            "libatasmart4": {
+                                "type": "dpkg",
+                                "version": "0.19-6+b2"
+                            },
+                            "libatomic1": {
+                                "type": "dpkg",
+                                "version": "17-20261212-2"
+                            },
+                            "libattr1": {
+                                "type": "dpkg",
+                                "version": "1:2.6.0-1"
+                            },
+                            "libaudit-common": {
+                                "type": "dpkg",
+                                "version": "1:4.2.2-1"
+                            },
+                            "libaudit1": {
+                                "type": "dpkg",
+                                "version": "1:4.2.2-1"
+                            },
+                            "libavahi-client3": {
+                                "type": "dpkg",
+                                "version": "0.8-22"
+                            },
+                            "libavahi-common-data": {
+                                "type": "dpkg",
+                                "version": "0.8-22"
+                            },
+                            "libavahi-common3": {
+                                "type": "dpkg",
+                                "version": "0.8-22"
+                            },
+                            "libb2-1": {
+                                "type": "dpkg",
+                                "version": "0.98.1-1.1+b3"
+                            },
+                            "libblas3": {
+                                "type": "dpkg",
+                                "version": "3.12.1-9"
+                            },
+                            "libblkid1": {
+                                "type": "dpkg",
+                                "version": "2.42.4-1"
+                            },
+                            "libblockdev-btrfs3": {
+                                "type": "dpkg",
+                                "version": "3.6.0-2"
+                            },
+                            "libblockdev-crypto3": {
+                                "type": "dpkg",
+                                "version": "3.6.0-2"
+                            },
+                            "libblockdev-fs3": {
+                                "type": "dpkg",
+                                "version": "3.6.0-2"
+                            },
+                            "libblockdev-loop3": {
+                                "type": "dpkg",
+                                "version": "3.6.0-2"
+                            },
+                            "libblockdev-lvm3": {
+                                "type": "dpkg",
+                                "version": "3.6.0-2"
+                            },
+                            "libblockdev-mdraid3": {
+                                "type": "dpkg",
+                                "version": "3.6.0-2"
+                            },
+                            "libblockdev-nvme3": {
+                                "type": "dpkg",
+                                "version": "3.6.0-2"
+                            },
+                            "libblockdev-part3": {
+                                "type": "dpkg",
+                                "version": "3.6.0-2"
+                            },
+                            "libblockdev-smart3": {
+                                "type": "dpkg",
+                                "version": "3.6.0-2"
+                            },
+                            "libblockdev-swap3": {
+                                "type": "dpkg",
+                                "version": "3.6.0-2"
+                            },
+                            "libblockdev-utils3": {
+                                "type": "dpkg",
+                                "version": "3.6.0-2"
+                            },
+                            "libblockdev3": {
+                                "type": "dpkg",
+                                "version": "3.6.0-2"
+                            },
+                            "libbpf1": {
+                                "type": "dpkg",
+                                "version": "1:1.8.0-1"
+                            },
+                            "libbrotli1": {
+                                "type": "dpkg",
+                                "version": "1.2.1-1"
+                            },
+                            "libbsd0": {
+                                "type": "dpkg",
+                                "version": "0.12.2-3"
+                            },
+                            "libburn4t64": {
+                                "type": "dpkg",
+                                "version": "1.5.8-1.3"
+                            },
+                            "libbytesize-common": {
+                                "type": "dpkg",
+                                "version": "2.12-3"
+                            },
+                            "libbytesize1": {
+                                "type": "dpkg",
+                                "version": "2.12-3"
+                            },
+                            "libbz2-1.0": {
+                                "type": "dpkg",
+                                "version": "1.0.8-7"
+                            },
+                            "libc-bin": {
+                                "type": "dpkg",
+                                "version": "2.43-9"
+                            },
+                            "libc-gconv-modules-extra": {
+                                "type": "dpkg",
+                                "version": "2.43-9"
+                            },
+                            "libc-l10n": {
+                                "type": "dpkg",
+                                "version": "2.43-9"
+                            },
+                            "libc6": {
+                                "type": "dpkg",
+                                "version": "2.43-9"
+                            },
+                            "libc6-i386": {
+                                "type": "dpkg",
+                                "version": "2.43-9"
+                            },
+                            "libcap-ng0": {
+                                "type": "dpkg",
+                                "version": "0.9.6-1+b1"
+                            },
+                            "libcap2": {
+                                "type": "dpkg",
+                                "version": "1:2.78-1+b2"
+                            },
+                            "libcap2-bin": {
+                                "type": "dpkg",
+                                "version": "1:2.78-1+b2"
+                            },
+                            "libcbor0.10": {
+                                "type": "dpkg",
+                                "version": "0.10.2-2.2"
+                            },
+                            "libcom-err2": {
+                                "type": "dpkg",
+                                "version": "1.47.4-1+b3"
+                            },
+                            "libconfig15": {
+                                "type": "dpkg",
+                                "version": "1.8.2+ds-1"
+                            },
+                            "libcrypt1": {
+                                "type": "dpkg",
+                                "version": "1:4.5.2+20251210-1"
+                            },
+                            "libcryptsetup12": {
+                                "type": "dpkg",
+                                "version": "2:2.8.9-1"
+                            },
+                            "libcurl3t64-gnutls": {
+                                "type": "dpkg",
+                                "version": "8.24.0~rc2-1"
+                            },
+                            "libcurl4-gnutls": {
+                                "type": "dpkg",
+                                "version": "8.24.0~rc2-1"
+                            },
+                            "libcurl4t64": {
+                                "type": "dpkg",
+                                "version": "8.24.0~rc2-1"
+                            },
+                            "libdb5.3t64": {
+                                "type": "dpkg",
+                                "version": "5.3.28+dfsg2-12"
+                            },
+                            "libdbus-1-3": {
+                                "type": "dpkg",
+                                "version": "1.16.6-2"
+                            },
+                            "libdebconfclient0": {
+                                "type": "dpkg",
+                                "version": "0.284"
+                            },
+                            "libdevmapper-event1.02.1": {
+                                "type": "dpkg",
+                                "version": "2:1.02.205-2+b2"
+                            },
+                            "libdevmapper1.02.1": {
+                                "type": "dpkg",
+                                "version": "2:1.02.205-2+b2"
+                            },
+                            "libedit2": {
+                                "type": "dpkg",
+                                "version": "3.1-20260512-1"
+                            },
+                            "libefiboot1t64": {
+                                "type": "dpkg",
+                                "version": "39-2+b2"
+                            },
+                            "libefisec1t64": {
+                                "type": "dpkg",
+                                "version": "39-2+b2"
+                            },
+                            "libefivar1t64": {
+                                "type": "dpkg",
+                                "version": "39-2+b2"
+                            },
+                            "libelf1t64": {
+                                "type": "dpkg",
+                                "version": "0.197-2"
+                            },
+                            "liberror-perl": {
+                                "type": "dpkg",
+                                "version": "0.17031-1"
+                            },
+                            "libev4t64": {
+                                "type": "dpkg",
+                                "version": "1:4.33-3"
+                            },
+                            "libevent-2.1-7t64": {
+                                "type": "dpkg",
+                                "version": "2.1.13-stable-1"
+                            },
+                            "libevent-core-2.1-7t64": {
+                                "type": "dpkg",
+                                "version": "2.1.13-stable-1"
+                            },
+                            "libexpat1": {
+                                "type": "dpkg",
+                                "version": "2.11.0-2"
+                            },
+                            "libext2fs2t64": {
+                                "type": "dpkg",
+                                "version": "1.47.4-1+b3"
+                            },
+                            "libfdisk1": {
+                                "type": "dpkg",
+                                "version": "2.42.4-1"
+                            },
+                            "libfdt1": {
+                                "type": "dpkg",
+                                "version": "1.8.1-2"
+                            },
+                            "libffi8": {
+                                "type": "dpkg",
+                                "version": "3.8.3-2"
+                            },
+                            "libfido2-1": {
+                                "type": "dpkg",
+                                "version": "1.17.0-2"
+                            },
+                            "libfreeipmi17": {
+                                "type": "dpkg",
+                                "version": "1.6.20-1"
+                            },
+                            "libfsplib0t64": {
+                                "type": "dpkg",
+                                "version": "0.14-5.1"
+                            },
+                            "libfstrm0": {
+                                "type": "dpkg",
+                                "version": "0.6.1-1+b4"
+                            },
+                            "libfuse3-4": {
+                                "type": "dpkg",
+                                "version": "3.18.3-1"
+                            },
+                            "libgc1": {
+                                "type": "dpkg",
+                                "version": "1:8.2.12-1"
+                            },
+                            "libgcc-s1": {
+                                "type": "dpkg",
+                                "version": "17-20261212-2"
+                            },
+                            "libgcrypt20": {
+                                "type": "dpkg",
+                                "version": "1.12.5-2"
+                            },
+                            "libgdbm-compat4t64": {
+                                "type": "dpkg",
+                                "version": "1.26-1+b2"
+                            },
+                            "libgdbm6t64": {
+                                "type": "dpkg",
+                                "version": "1.26-1+b2"
+                            },
+                            "libglib2.0-0t64": {
+                                "type": "dpkg",
+                                "version": "2.90.2-1"
+                            },
+                            "libgmp10": {
+                                "type": "dpkg",
+                                "version": "2:6.3.0+dfsg-6"
+                            },
+                            "libgnutls30t64": {
+                                "type": "dpkg",
+                                "version": "3.8.14-2"
+                            },
+                            "libgomp1": {
+                                "type": "dpkg",
+                                "version": "17-20261212-2"
+                            },
+                            "libgpg-error0": {
+                                "type": "dpkg",
+                                "version": "1.62-2"
+                            },
+                            "libgpgme45": {
+                                "type": "dpkg",
+                                "version": "2.3.1-1"
+                            },
+                            "libgpm2": {
+                                "type": "dpkg",
+                                "version": "1.20.7-12+b2"
+                            },
+                            "libgssapi-krb5-2": {
+                                "type": "dpkg",
+                                "version": "1.22.3-1"
+                            },
+                            "libgudev-1.0-0": {
+                                "type": "dpkg",
+                                "version": "238-7+b2"
+                            },
+                            "libhogweed6t64": {
+                                "type": "dpkg",
+                                "version": "3.10.2-1+b1"
+                            },
+                            "libicu78": {
+                                "type": "dpkg",
+                                "version": "78.3-2"
+                            },
+                            "libidn2-0": {
+                                "type": "dpkg",
+                                "version": "2.3.8-5"
+                            },
+                            "libinih1": {
+                                "type": "dpkg",
+                                "version": "63-1"
+                            },
+                            "libip4tc2": {
+                                "type": "dpkg",
+                                "version": "1.8.13-1"
+                            },
+                            "libip6tc2": {
+                                "type": "dpkg",
+                                "version": "1.8.13-1"
+                            },
+                            "libiperf0": {
+                                "type": "dpkg",
+                                "version": "3.22.1-4"
+                            },
+                            "libisal2": {
+                                "type": "dpkg",
+                                "version": "2.31.1-3"
+                            },
+                            "libisoburn1t64": {
+                                "type": "dpkg",
+                                "version": "1.5.8.pl02-2"
+                            },
+                            "libisofs6t64": {
+                                "type": "dpkg",
+                                "version": "1.5.8.pl02-1.2"
+                            },
+                            "libiw30t64": {
+                                "type": "dpkg",
+                                "version": "30~pre9-23"
+                            },
+                            "libjansson4": {
+                                "type": "dpkg",
+                                "version": "2.15.1-1"
+                            },
+                            "libjemalloc2": {
+                                "type": "dpkg",
+                                "version": "5.3.1-2"
+                            },
+                            "libjson-c5": {
+                                "type": "dpkg",
+                                "version": "0.19+ds-1"
+                            },
+                            "libjson-glib-1.0-0": {
+                                "type": "dpkg",
+                                "version": "1.10.8+ds-2+b1"
+                            },
+                            "libjson-glib-1.0-common": {
+                                "type": "dpkg",
+                                "version": "1.10.8+ds-2"
+                            },
+                            "libjte2": {
+                                "type": "dpkg",
+                                "version": "1.22-4+b3"
+                            },
+                            "libk5crypto3": {
+                                "type": "dpkg",
+                                "version": "1.22.3-1"
+                            },
+                            "libkeyutils1": {
+                                "type": "dpkg",
+                                "version": "1.6.3-6+b2"
+                            },
+                            "libklibc": {
+                                "type": "dpkg",
+                                "version": "2.0.14-1+b2"
+                            },
+                            "libkmod2": {
+                                "type": "dpkg",
+                                "version": "34.4-1"
+                            },
+                            "libkrb5-3": {
+                                "type": "dpkg",
+                                "version": "1.22.3-1"
+                            },
+                            "libkrb5support0": {
+                                "type": "dpkg",
+                                "version": "1.22.3-1"
+                            },
+                            "libksba8": {
+                                "type": "dpkg",
+                                "version": "1.9.2-2"
+                            },
+                            "liblastlog2-2": {
+                                "type": "dpkg",
+                                "version": "2.42.4-1"
+                            },
+                            "libldap2": {
+                                "type": "dpkg",
+                                "version": "2.6.14+dfsg-2+b1"
+                            },
+                            "libldb2": {
+                                "type": "dpkg",
+                                "version": "2:2.11.0+samba4.25.3+dfsg-1"
+                            },
+                            "liblinear4": {
+                                "type": "dpkg",
+                                "version": "2.3.0+dfsg-5+b3"
+                            },
+                            "liblmdb0": {
+                                "type": "dpkg",
+                                "version": "0.9.35-1"
+                            },
+                            "liblocale-gettext-perl": {
+                                "type": "dpkg",
+                                "version": "1.07-10+b2"
+                            },
+                            "liblsof0": {
+                                "type": "dpkg",
+                                "version": "4.99.7+dfsg-1"
+                            },
+                            "liblua5.3-0": {
+                                "type": "dpkg",
+                                "version": "5.3.6-5"
+                            },
+                            "liblua5.4-0": {
+                                "type": "dpkg",
+                                "version": "5.4.9-2"
+                            },
+                            "liblvm2cmd2.03": {
+                                "type": "dpkg",
+                                "version": "2.03.31-2+b2"
+                            },
+                            "liblz4-1": {
+                                "type": "dpkg",
+                                "version": "1.10.0-10"
+                            },
+                            "liblzma5": {
+                                "type": "dpkg",
+                                "version": "5.8.5-1"
+                            },
+                            "liblzo2-2": {
+                                "type": "dpkg",
+                                "version": "2.10-3+b2"
+                            },
+                            "libmagic-mgc": {
+                                "type": "dpkg",
+                                "version": "1:5.47-4"
+                            },
+                            "libmagic1t64": {
+                                "type": "dpkg",
+                                "version": "1:5.47-4"
+                            },
+                            "libmaxminddb0": {
+                                "type": "dpkg",
+                                "version": "1.14.1-1"
+                            },
+                            "libmd0": {
+                                "type": "dpkg",
+                                "version": "1.3.0-1"
+                            },
+                            "libmnl0": {
+                                "type": "dpkg",
+                                "version": "1.0.5-3+b2"
+                            },
+                            "libmount1": {
+                                "type": "dpkg",
+                                "version": "2.42.4-1"
+                            },
+                            "libmpfr6": {
+                                "type": "dpkg",
+                                "version": "4.2.2-3"
+                            },
+                            "libmspack0t64": {
+                                "type": "dpkg",
+                                "version": "0.12-1"
+                            },
+                            "libncurses6": {
+                                "type": "dpkg",
+                                "version": "6.6+20260608-2"
+                            },
+                            "libncursesw6": {
+                                "type": "dpkg",
+                                "version": "6.6+20260608-2"
+                            },
+                            "libnet9": {
+                                "type": "dpkg",
+                                "version": "1.3+dfsg-3+b2"
+                            },
+                            "libnetfilter-conntrack3": {
+                                "type": "dpkg",
+                                "version": "1.1.1-1"
+                            },
+                            "libnettle8t64": {
+                                "type": "dpkg",
+                                "version": "3.10.2-1+b1"
+                            },
+                            "libnewt0.52": {
+                                "type": "dpkg",
+                                "version": "0.52.25-2+b2"
+                            },
+                            "libnfnetlink0": {
+                                "type": "dpkg",
+                                "version": "1.0.2-3+b2"
+                            },
+                            "libnftables1": {
+                                "type": "dpkg",
+                                "version": "1.1.7-3"
+                            },
+                            "libnftnl11": {
+                                "type": "dpkg",
+                                "version": "1.3.2-1"
+                            },
+                            "libnghttp2-14": {
+                                "type": "dpkg",
+                                "version": "1.71.0-1"
+                            },
+                            "libnghttp3-9": {
+                                "type": "dpkg",
+                                "version": "1.17.0-1"
+                            },
+                            "libngtcp2-16": {
+                                "type": "dpkg",
+                                "version": "1.24.0-1"
+                            },
+                            "libngtcp2-crypto-gnutls8": {
+                                "type": "dpkg",
+                                "version": "1.24.0-1"
+                            },
+                            "libngtcp2-crypto-ossl0": {
+                                "type": "dpkg",
+                                "version": "1.24.0-1"
+                            },
+                            "libnl-3-200": {
+                                "type": "dpkg",
+                                "version": "3.12.0-2+b1"
+                            },
+                            "libnl-genl-3-200": {
+                                "type": "dpkg",
+                                "version": "3.12.0-2+b1"
+                            },
+                            "libnl-route-3-200": {
+                                "type": "dpkg",
+                                "version": "3.12.0-2+b1"
+                            },
+                            "libnpth0t64": {
+                                "type": "dpkg",
+                                "version": "1.8-4"
+                            },
+                            "libnspr4": {
+                                "type": "dpkg",
+                                "version": "2:4.41-1"
+                            },
+                            "libnss3": {
+                                "type": "dpkg",
+                                "version": "2:3.134-1"
+                            },
+                            "libntfs-3g92": {
+                                "type": "dpkg",
+                                "version": "1:2026.11.30-2"
+                            },
+                            "libnvme1t64": {
+                                "type": "dpkg",
+                                "version": "1.16.2-1+b1"
+                            },
+                            "liboath0t64": {
+                                "type": "dpkg",
+                                "version": "2.6.15-1+b1"
+                            },
+                            "libp11-kit0": {
+                                "type": "dpkg",
+                                "version": "0.26.6-2"
+                            },
+                            "libpam-modules": {
+                                "type": "dpkg",
+                                "version": "1.7.0-8"
+                            },
+                            "libpam-modules-bin": {
+                                "type": "dpkg",
+                                "version": "1.7.0-8"
+                            },
+                            "libpam-runtime": {
+                                "type": "dpkg",
+                                "version": "1.7.0-8"
+                            },
+                            "libpam0g": {
+                                "type": "dpkg",
+                                "version": "1.7.0-8"
+                            },
+                            "libparted2t64": {
+                                "type": "dpkg",
+                                "version": "3.8-2"
+                            },
+                            "libpcap0.8t64": {
+                                "type": "dpkg",
+                                "version": "1.11.1-1"
+                            },
+                            "libpci3": {
+                                "type": "dpkg",
+                                "version": "1:3.15.0-2"
+                            },
+                            "libpcre2-8-0": {
+                                "type": "dpkg",
+                                "version": "10.49-1"
+                            },
+                            "libpcsclite1": {
+                                "type": "dpkg",
+                                "version": "2.5.5-1"
+                            },
+                            "libperl5.44": {
+                                "type": "dpkg",
+                                "version": "5.44.0-3"
+                            },
+                            "libpipeline1": {
+                                "type": "dpkg",
+                                "version": "1.5.8-3"
+                            },
+                            "libpkcs11-helper1t64": {
+                                "type": "dpkg",
+                                "version": "1.31.0-2"
+                            },
+                            "libpolkit-agent-1-0": {
+                                "type": "dpkg",
+                                "version": "128-1"
+                            },
+                            "libpolkit-gobject-1-0": {
+                                "type": "dpkg",
+                                "version": "128-1"
+                            },
+                            "libpopt0": {
+                                "type": "dpkg",
+                                "version": "1.19+dfsg-3"
+                            },
+                            "libproc2-1": {
+                                "type": "dpkg",
+                                "version": "2:4.0.8-1"
+                            },
+                            "libprotobuf-c1": {
+                                "type": "dpkg",
+                                "version": "1.5.1-1+b2"
+                            },
+                            "libpsl5t64": {
+                                "type": "dpkg",
+                                "version": "0.23.3-1"
+                            },
+                            "libptytty0": {
+                                "type": "dpkg",
+                                "version": "2.0-1+b3"
+                            },
+                            "libpython3-stdlib": {
+                                "type": "dpkg",
+                                "version": "3.14.8-1"
+                            },
+                            "libpython3.14": {
+                                "type": "dpkg",
+                                "version": "3.14.11-1"
+                            },
+                            "libpython3.14-minimal": {
+                                "type": "dpkg",
+                                "version": "3.14.11-1"
+                            },
+                            "libpython3.14-stdlib": {
+                                "type": "dpkg",
+                                "version": "3.14.11-1"
+                            },
+                            "libreadline8t64": {
+                                "type": "dpkg",
+                                "version": "8.3-5"
+                            },
+                            "librsync2t64": {
+                                "type": "dpkg",
+                                "version": "2.3.4-2"
+                            },
+                            "libsasl2-2": {
+                                "type": "dpkg",
+                                "version": "2.1.28+dfsg1-13"
+                            },
+                            "libsasl2-modules-db": {
+                                "type": "dpkg",
+                                "version": "2.1.28+dfsg1-13"
+                            },
+                            "libsctp1": {
+                                "type": "dpkg",
+                                "version": "1.0.21+dfsg-2"
+                            },
+                            "libseccomp2": {
+                                "type": "dpkg",
+                                "version": "2.6.2-2"
+                            },
+                            "libselinux1": {
+                                "type": "dpkg",
+                                "version": "3.11-2.1+b1"
+                            },
+                            "libsemanage-common": {
+                                "type": "dpkg",
+                                "version": "3.11-1"
+                            },
+                            "libsemanage2": {
+                                "type": "dpkg",
+                                "version": "3.11-1+b2"
+                            },
+                            "libsensors-config": {
+                                "type": "dpkg",
+                                "version": "1:3.6.2-2"
+                            },
+                            "libsensors5": {
+                                "type": "dpkg",
+                                "version": "1:3.6.2-2+b2"
+                            },
+                            "libsepol2": {
+                                "type": "dpkg",
+                                "version": "3.12-1"
+                            },
+                            "libslang2": {
+                                "type": "dpkg",
+                                "version": "2.3.3-6"
+                            },
+                            "libsmartcols1": {
+                                "type": "dpkg",
+                                "version": "2.42.4-1"
+                            },
+                            "libsmbclient0": {
+                                "type": "dpkg",
+                                "version": "2:4.25.3+dfsg-1"
+                            },
+                            "libsnmp-base": {
+                                "type": "dpkg",
+                                "version": "5.9.5.2+dfsg-5"
+                            },
+                            "libsnmp45": {
+                                "type": "dpkg",
+                                "version": "5.9.5.2+dfsg-5"
+                            },
+                            "libsqlite3-0": {
+                                "type": "dpkg",
+                                "version": "3.54.1-2"
+                            },
+                            "libss2": {
+                                "type": "dpkg",
+                                "version": "1.47.4-1+b3"
+                            },
+                            "libssh2-1t64": {
+                                "type": "dpkg",
+                                "version": "1.11.1-6"
+                            },
+                            "libssl3t64": {
+                                "type": "dpkg",
+                                "version": "3.6.5-2"
+                            },
+                            "libstdc++6": {
+                                "type": "dpkg",
+                                "version": "17-20261212-2"
+                            },
+                            "libsystemd-shared": {
+                                "type": "dpkg",
+                                "version": "262.2-1"
+                            },
+                            "libsystemd0": {
+                                "type": "dpkg",
+                                "version": "262.2-1"
+                            },
+                            "libtalloc2": {
+                                "type": "dpkg",
+                                "version": "2:2.5.0+samba4.25.3+dfsg-1"
+                            },
+                            "libtasn1-6": {
+                                "type": "dpkg",
+                                "version": "4.21.0-2+b1"
+                            },
+                            "libtdb1": {
+                                "type": "dpkg",
+                                "version": "2:1.4.15+samba4.25.3+dfsg-1"
+                            },
+                            "libtevent0t64": {
+                                "type": "dpkg",
+                                "version": "2:0.17.4+samba4.25.3+dfsg-1"
+                            },
+                            "libtext-charwidth-perl": {
+                                "type": "dpkg",
+                                "version": "0.04-12+b2"
+                            },
+                            "libtext-iconv-perl": {
+                                "type": "dpkg",
+                                "version": "1.7-9+b2"
+                            },
+                            "libtext-wrapi18n-perl": {
+                                "type": "dpkg",
+                                "version": "0.06-11"
+                            },
+                            "libtinfo6": {
+                                "type": "dpkg",
+                                "version": "6.6+20260608-2"
+                            },
+                            "libtirpc-common": {
+                                "type": "dpkg",
+                                "version": "1.3.7+ds-1"
+                            },
+                            "libtirpc3t64": {
+                                "type": "dpkg",
+                                "version": "1.3.7+ds-1"
+                            },
+                            "libtre5": {
+                                "type": "dpkg",
+                                "version": "0.9.0-2"
+                            },
+                            "libuchardet0": {
+                                "type": "dpkg",
+                                "version": "0.0.8-2+b2"
+                            },
+                            "libudev1": {
+                                "type": "dpkg",
+                                "version": "262.2-1"
+                            },
+                            "libudisks2-0": {
+                                "type": "dpkg",
+                                "version": "2.12.0-1"
+                            },
+                            "libunistring5": {
+                                "type": "dpkg",
+                                "version": "1.4.2-1"
+                            },
+                            "libunwind8": {
+                                "type": "dpkg",
+                                "version": "1.8.1-0.4"
+                            },
+                            "liburcu8t64": {
+                                "type": "dpkg",
+                                "version": "0.15.7-1"
+                            },
+                            "libusb-1.0-0": {
+                                "type": "dpkg",
+                                "version": "2:1.0.30-1"
+                            },
+                            "libuuid1": {
+                                "type": "dpkg",
+                                "version": "2.42.4-1"
+                            },
+                            "libuv1t64": {
+                                "type": "dpkg",
+                                "version": "1.53.0-1"
+                            },
+                            "libvolume-key1": {
+                                "type": "dpkg",
+                                "version": "0.3.12-10+b2"
+                            },
+                            "libwbclient0": {
+                                "type": "dpkg",
+                                "version": "2:4.25.3+dfsg-1"
+                            },
+                            "libwrap0": {
+                                "type": "dpkg",
+                                "version": "7.6.q-37"
+                            },
+                            "libwtmpdb0": {
+                                "type": "dpkg",
+                                "version": "0.81.0-1"
+                            },
+                            "libxkbcommon0": {
+                                "type": "dpkg",
+                                "version": "1.13.1-1"
+                            },
+                            "libxml2-16": {
+                                "type": "dpkg",
+                                "version": "2.15.4+dfsg-1+b1"
+                            },
+                            "libxtables12": {
+                                "type": "dpkg",
+                                "version": "1.8.13-1"
+                            },
+                            "libxxhash0": {
+                                "type": "dpkg",
+                                "version": "0.8.3-2+b2"
+                            },
+                            "libyaml-0-2": {
+                                "type": "dpkg",
+                                "version": "0.2.7-1"
+                            },
+                            "libzstd1": {
+                                "type": "dpkg",
+                                "version": "1.6.0+dfsg-0.4"
+                            },
+                            "linux-base": {
+                                "type": "dpkg",
+                                "version": "4.17"
+                            },
+                            "linux-base-7.3.9+deb14-amd64": {
+                                "type": "dpkg",
+                                "version": "7.3.9-1"
+                            },
+                            "linux-base-amd64": {
+                                "type": "dpkg",
+                                "version": "7.3.9-1"
+                            },
+                            "linux-binary-7.3.9+deb14-amd64": {
+                                "type": "dpkg",
+                                "version": "7.3.9-1"
+                            },
+                            "linux-image-7.3.9+deb14-amd64": {
+                                "type": "dpkg",
+                                "version": "7.3.9-1"
+                            },
+                            "linux-image-amd64": {
+                                "type": "dpkg",
+                                "version": "7.3.9-1"
+                            },
+                            "linux-modules-7.3.9+deb14-amd64": {
+                                "type": "dpkg",
+                                "version": "7.3.9-1"
+                            },
+                            "linux-modules-amd64": {
+                                "type": "dpkg",
+                                "version": "7.3.9-1"
+                            },
+                            "linux-sysctl-defaults": {
+                                "type": "dpkg",
+                                "version": "4.17"
+                            },
+                            "live-boot": {
+                                "type": "dpkg",
+                                "version": "1:20250815"
+                            },
+                            "live-boot-initramfs-tools": {
+                                "type": "dpkg",
+                                "version": "1:20250815"
+                            },
+                            "live-tools": {
+                                "type": "dpkg",
+                                "version": "1:20240525"
+                            },
+                            "lldpd": {
+                                "type": "dpkg",
+                                "version": "1.0.23-1"
+                            },
+                            "lm-sensors": {
+                                "type": "dpkg",
+                                "version": "1:3.6.2-2+b2"
+                            },
+                            "locales": {
+                                "type": "dpkg",
+                                "version": "2.43-9"
+                            },
+                            "login": {
+                                "type": "dpkg",
+                                "version": "1:4.16.0-2+really2.42.4-1"
+                            },
+                            "login.defs": {
+                                "type": "dpkg",
+                                "version": "1:4.20.5-1"
+                            },
+                            "logrotate": {
+                                "type": "dpkg",
+                                "version": "3.22.0-1"
+                            },
+                            "logsave": {
+                                "type": "dpkg",
+                                "version": "1.47.4-1+b3"
+                            },
+                            "lpr": {
+                                "type": "dpkg",
+                                "version": "1:2008.05.17.4"
+                            },
+                            "lrzip": {
+                                "type": "dpkg",
+                                "version": "0.660-1"
+                            },
+                            "lrzsz": {
+                                "type": "dpkg",
+                                "version": "0.13.1-1"
+                            },
+                            "lsb-release": {
+                                "type": "dpkg",
+                                "version": "12.1-2"
+                            },
+                            "lshw": {
+                                "type": "dpkg",
+                                "version": "02.19.git.2021.06.19.996aaad9c7-2.1"
+                            },
+                            "lsof": {
+                                "type": "dpkg",
+                                "version": "4.99.7+dfsg-1"
+                            },
+                            "ltrace": {
+                                "type": "dpkg",
+                                "version": "0.7.91~git20230705.8eabf68-4+b1"
+                            },
+                            "lvm2": {
+                                "type": "dpkg",
+                                "version": "2.03.31-2+b2"
+                            },
+                            "lz4": {
+                                "type": "dpkg",
+                                "version": "1.10.0-10"
+                            },
+                            "lzip": {
+                                "type": "dpkg",
+                                "version": "1.26-2"
+                            },
+                            "lzop": {
+                                "type": "dpkg",
+                                "version": "1.04-2"
+                            },
+                            "man-db": {
+                                "type": "dpkg",
+                                "version": "2.13.3-1"
+                            },
+                            "mawk": {
+                                "type": "dpkg",
+                                "version": "1.3.4.20260302-2"
+                            },
+                            "mbr": {
+                                "type": "dpkg",
+                                "version": "1.2.2"
+                            },
+                            "mc": {
+                                "type": "dpkg",
+                                "version": "3:4.8.33-1.1"
+                            },
+                            "mc-data": {
+                                "type": "dpkg",
+                                "version": "3:4.8.33-1.1"
+                            },
+                            "mdadm": {
+                                "type": "dpkg",
+                                "version": "4.6-3"
+                            },
+                            "media-types": {
+                                "type": "dpkg",
+                                "version": "14.0.0"
+                            },
+                            "memtester": {
+                                "type": "dpkg",
+                                "version": "4.7.1-1"
+                            },
+                            "minicom": {
+                                "type": "dpkg",
+                                "version": "2.11.1-2"
+                            },
+                            "mount": {
+                                "type": "dpkg",
+                                "version": "2.42.4-1"
+                            },
+                            "mscompress": {
+                                "type": "dpkg",
+                                "version": "0.4-10"
+                            },
+                            "msr-tools": {
+                                "type": "dpkg",
+                                "version": "1.3+git20220805.7d78c80-1"
+                            },
+                            "mt-st": {
+                                "type": "dpkg",
+                                "version": "1.9-1"
+                            },
+                            "mtools": {
+                                "type": "dpkg",
+                                "version": "4.0.50-1"
+                            },
+                            "mtr-tiny": {
+                                "type": "dpkg",
+                                "version": "0.96-2+b1"
+                            },
+                            "nano": {
+                                "type": "dpkg",
+                                "version": "9.3-1"
+                            },
+                            "ncal": {
+                                "type": "dpkg",
+                                "version": "12.1.8"
+                            },
+                            "ncat": {
+                                "type": "dpkg",
+                                "version": "7.993+dfsg-1"
+                            },
+                            "ncdu": {
+                                "type": "dpkg",
+                                "version": "1.22-1"
+                            },
+                            "ncurses-base": {
+                                "type": "dpkg",
+                                "version": "6.6+20260608-2"
+                            },
+                            "ncurses-bin": {
+                                "type": "dpkg",
+                                "version": "6.6+20260608-2"
+                            },
+                            "ncurses-term": {
+                                "type": "dpkg",
+                                "version": "6.6+20260608-2"
+                            },
+                            "net-tools": {
+                                "type": "dpkg",
+                                "version": "2.10-2"
+                            },
+                            "netbase": {
+                                "type": "dpkg",
+                                "version": "6.6"
+                            },
+                            "netcat-openbsd": {
+                                "type": "dpkg",
+                                "version": "1.239-1"
+                            },
+                            "netcat-traditional": {
+                                "type": "dpkg",
+                                "version": "1.10-51"
+                            },
+                            "nftables": {
+                                "type": "dpkg",
+                                "version": "1.1.7-3"
+                            },
+                            "nicstat": {
+                                "type": "dpkg",
+                                "version": "1.95+git20150820.3c2407d-1"
+                            },
+                            "ninvaders": {
+                                "type": "dpkg",
+                                "version": "0.1.1-6+b1"
+                            },
+                            "nmap": {
+                                "type": "dpkg",
+                                "version": "7.993+dfsg-1"
+                            },
+                            "nmap-common": {
+                                "type": "dpkg",
+                                "version": "7.993+dfsg-1"
+                            },
+                            "ntfs-3g": {
+                                "type": "dpkg",
+                                "version": "1:2026.11.30-2"
+                            },
+                            "ntpsec-ntpdate": {
+                                "type": "dpkg",
+                                "version": "1.2.5+dfsg-1"
+                            },
+                            "ntpsec-ntpdig": {
+                                "type": "dpkg",
+                                "version": "1.2.5+dfsg-1"
+                            },
+                            "nvme-cli": {
+                                "type": "dpkg",
+                                "version": "2.16-1"
+                            },
+                            "nwipe": {
+                                "type": "dpkg",
+                                "version": "0.39-1+b1"
+                            },
+                            "nyancat": {
+                                "type": "dpkg",
+                                "version": "1.5.2-1"
+                            },
+                            "oathtool": {
+                                "type": "dpkg",
+                                "version": "2.6.15-1+b1"
+                            },
+                            "openssh-client": {
+                                "type": "dpkg",
+                                "version": "1:10.6p2-1"
+                            },
+                            "openssh-common": {
+                                "type": "dpkg",
+                                "version": "1:10.6p2-1"
+                            },
+                            "openssh-server": {
+                                "type": "dpkg",
+                                "version": "1:10.6p2-1"
+                            },
+                            "openssh-sftp-server": {
+                                "type": "dpkg",
+                                "version": "1:10.6p2-1"
+                            },
+                            "openssl": {
+                                "type": "dpkg",
+                                "version": "3.6.5-2"
+                            },
+                            "openssl-provider-legacy": {
+                                "type": "dpkg",
+                                "version": "3.6.5-2"
+                            },
+                            "openvpn": {
+                                "type": "dpkg",
+                                "version": "2.7.10-1"
+                            },
+                            "partclone": {
+                                "type": "dpkg",
+                                "version": "0.3.56-1"
+                            },
+                            "parted": {
+                                "type": "dpkg",
+                                "version": "3.8-2"
+                            },
+                            "passwd": {
+                                "type": "dpkg",
+                                "version": "1:4.20.5-1"
+                            },
+                            "patch": {
+                                "type": "dpkg",
+                                "version": "2.8.1-1"
+                            },
+                            "pci.ids": {
+                                "type": "dpkg",
+                                "version": "0.0~2026.12.06-1"
+                            },
+                            "pciutils": {
+                                "type": "dpkg",
+                                "version": "1:3.15.0-2"
+                            },
+                            "pcmciautils": {
+                                "type": "dpkg",
+                                "version": "018-19"
+                            },
+                            "perl": {
+                                "type": "dpkg",
+                                "version": "5.44.0-3"
+                            },
+                            "perl-base": {
+                                "type": "dpkg",
+                                "version": "5.44.0-3"
+                            },
+                            "perl-modules-5.44": {
+                                "type": "dpkg",
+                                "version": "5.44.0-3"
+                            },
+                            "picocom": {
+                                "type": "dpkg",
+                                "version": "2024-07-0.1"
+                            },
+                            "pinentry-curses": {
+                                "type": "dpkg",
+                                "version": "1.3.3-3"
+                            },
+                            "powermgmt-base": {
+                                "type": "dpkg",
+                                "version": "1.39"
+                            },
+                            "ppp": {
+                                "type": "dpkg",
+                                "version": "2.5.5-1+1"
+                            },
+                            "pppconfig": {
+                                "type": "dpkg",
+                                "version": "2.3.31"
+                            },
+                            "pppoe": {
+                                "type": "dpkg",
+                                "version": "4.0-1"
+                            },
+                            "pptp-linux": {
+                                "type": "dpkg",
+                                "version": "1.10.0-2"
+                            },
+                            "procinfo": {
+                                "type": "dpkg",
+                                "version": "1:2.0.304-8"
+                            },
+                            "procps": {
+                                "type": "dpkg",
+                                "version": "2:4.0.8-1"
+                            },
+                            "psmisc": {
+                                "type": "dpkg",
+                                "version": "23.7-2"
+                            },
+                            "pv": {
+                                "type": "dpkg",
+                                "version": "1.12.7-1"
+                            },
+                            "pwgen": {
+                                "type": "dpkg",
+                                "version": "2.08-2"
+                            },
+                            "python3": {
+                                "type": "dpkg",
+                                "version": "3.14.8-1"
+                            },
+                            "python3-dbus": {
+                                "type": "dpkg",
+                                "version": "1.5.1-2"
+                            },
+                            "python3-minimal": {
+                                "type": "dpkg",
+                                "version": "3.14.8-1"
+                            },
+                            "python3-ntp": {
+                                "type": "dpkg",
+                                "version": "1.2.5+dfsg-1"
+                            },
+                            "python3-pyudev": {
+                                "type": "dpkg",
+                                "version": "0.24.4+tests-1"
+                            },
+                            "python3-typing-extensions": {
+                                "type": "dpkg",
+                                "version": "4.16.0-5"
+                            },
+                            "python3-urwid": {
+                                "type": "dpkg",
+                                "version": "4.2.5-1"
+                            },
+                            "python3-wcwidth": {
+                                "type": "dpkg",
+                                "version": "0.8.3+dfsg1-1"
+                            },
+                            "python3-yaml": {
+                                "type": "dpkg",
+                                "version": "6.0.3-1+b2"
+                            },
+                            "python3.14": {
+                                "type": "dpkg",
+                                "version": "3.14.11-1"
+                            },
+                            "python3.14-minimal": {
+                                "type": "dpkg",
+                                "version": "3.14.11-1"
+                            },
+                            "quota": {
+                                "type": "dpkg",
+                                "version": "4.11-1"
+                            },
+                            "quotatool": {
+                                "type": "dpkg",
+                                "version": "1:1.8.0-1"
+                            },
+                            "ranger": {
+                                "type": "dpkg",
+                                "version": "1.9.4-2.1"
+                            },
+                            "rdate": {
+                                "type": "dpkg",
+                                "version": "1:1.11-3"
+                            },
+                            "rdiff-backup": {
+                                "type": "dpkg",
+                                "version": "2.2.6-3+b4"
+                            },
+                            "readline-common": {
+                                "type": "dpkg",
+                                "version": "8.3-5"
+                            },
+                            "rename": {
+                                "type": "dpkg",
+                                "version": "2.02-2"
+                            },
+                            "rlwrap": {
+                                "type": "dpkg",
+                                "version": "0.47.1-0.1"
+                            },
+                            "rmlint": {
+                                "type": "dpkg",
+                                "version": "2.10.3-4"
+                            },
+                            "robotfindskitten": {
+                                "type": "dpkg",
+                                "version": "2.8284271.702-2"
+                            },
+                            "rover": {
+                                "type": "dpkg",
+                                "version": "1.0"
+                            },
+                            "rsync": {
+                                "type": "dpkg",
+                                "version": "3.5.2+ds1-2"
+                            },
+                            "runit-helper": {
+                                "type": "dpkg",
+                                "version": "2.16.7"
+                            },
+                            "samba-common": {
+                                "type": "dpkg",
+                                "version": "2:4.25.3+dfsg-1"
+                            },
+                            "samba-libs": {
+                                "type": "dpkg",
+                                "version": "2:4.25.3+dfsg-1"
+                            },
+                            "sbsigntool": {
+                                "type": "dpkg",
+                                "version": "0.9.5-2"
+                            },
+                            "screen": {
+                                "type": "dpkg",
+                                "version": "5.0.2-1"
+                            },
+                            "sdparm": {
+                                "type": "dpkg",
+                                "version": "1.12-3"
+                            },
+                            "sed": {
+                                "type": "dpkg",
+                                "version": "4.9-3"
+                            },
+                            "sensible-utils": {
+                                "type": "dpkg",
+                                "version": "0.0.26"
+                            },
+                            "setserial": {
+                                "type": "dpkg",
+                                "version": "2.17-59"
+                            },
+                            "sharutils": {
+                                "type": "dpkg",
+                                "version": "1:4.15.2-13"
+                            },
+                            "sipcalc": {
+                                "type": "dpkg",
+                                "version": "1.1.6-3"
+                            },
+                            "smartmontools": {
+                                "type": "dpkg",
+                                "version": "7.5-2"
+                            },
+                            "smbclient": {
+                                "type": "dpkg",
+                                "version": "2:4.25.3+dfsg-1"
+                            },
+                            "snmp": {
+                                "type": "dpkg",
+                                "version": "5.9.5.2+dfsg-5"
+                            },
+                            "socat": {
+                                "type": "dpkg",
+                                "version": "1.8.1.3-2"
+                            },
+                            "squashfs-tools": {
+                                "type": "dpkg",
+                                "version": "1:4.7.5-1"
+                            },
+                            "sqv": {
+                                "type": "dpkg",
+                                "version": "1.5.0-1"
+                            },
+                            "sshfs": {
+                                "type": "dpkg",
+                                "version": "3.7.3-1.2"
+                            },
+                            "strace": {
+                                "type": "dpkg",
+                                "version": "7.3+ds-1+b1"
+                            },
+                            "stress": {
+                                "type": "dpkg",
+                                "version": "1.0.7-2"
+                            },
+                            "stunnel": {
+                                "type": "dpkg",
+                                "version": "3:5.82-1"
+                            },
+                            "stunnel4": {
+                                "type": "dpkg",
+                                "version": "3:5.82-1"
+                            },
+                            "sudo": {
+                                "type": "dpkg",
+                                "version": "1.9.17p2-12"
+                            },
+                            "sunxi-tools": {
+                                "type": "dpkg",
+                                "version": "1.4.2+git20260530.d7bbd1-1"
+                            },
+                            "systemd": {
+                                "type": "dpkg",
+                                "version": "262.2-1"
+                            },
+                            "systemd-resolved": {
+                                "type": "dpkg",
+                                "version": "262.2-1"
+                            },
+                            "systemd-sysv": {
+                                "type": "dpkg",
+                                "version": "262.2-1"
+                            },
+                            "systemd-timesyncd": {
+                                "type": "dpkg",
+                                "version": "262.2-1"
+                            },
+                            "systemd-zram-generator": {
+                                "type": "dpkg",
+                                "version": "1.2.1-2+b2"
+                            },
+                            "sysvinit-utils": {
+                                "type": "dpkg",
+                                "version": "3.18-2"
+                            },
+                            "tar": {
+                                "type": "dpkg",
+                                "version": "1.35+dfsg-7"
+                            },
+                            "tcpdump": {
+                                "type": "dpkg",
+                                "version": "4.99.7-2"
+                            },
+                            "tftp-hpa": {
+                                "type": "dpkg",
+                                "version": "7.2+20261013-2"
+                            },
+                            "time": {
+                                "type": "dpkg",
+                                "version": "1.10-0.1"
+                            },
+                            "tmux": {
+                                "type": "dpkg",
+                                "version": "3.8-1"
+                            },
+                            "tofrodos": {
+                                "type": "dpkg",
+                                "version": "1.8.3+ds-1"
+                            },
+                            "traceroute": {
+                                "type": "dpkg",
+                                "version": "1:2.1.6-1"
+                            },
+                            "tzdata": {
+                                "type": "dpkg",
+                                "version": "2026f-1"
+                            },
+                            "ucf": {
+                                "type": "dpkg",
+                                "version": "3.0056"
+                            },
+                            "udev": {
+                                "type": "dpkg",
+                                "version": "262.2-1"
+                            },
+                            "udftools": {
+                                "type": "dpkg",
+                                "version": "2.3-2"
+                            },
+                            "udisks2": {
+                                "type": "dpkg",
+                                "version": "2.12.0-1"
+                            },
+                            "udisks2-btrfs": {
+                                "type": "dpkg",
+                                "version": "2.12.0-1"
+                            },
+                            "udisks2-lvm2": {
+                                "type": "dpkg",
+                                "version": "2.12.0-1"
+                            },
+                            "units": {
+                                "type": "dpkg",
+                                "version": "2.27-1"
+                            },
+                            "unp": {
+                                "type": "dpkg",
+                                "version": "2.0"
+                            },
+                            "unzip": {
+                                "type": "dpkg",
+                                "version": "6.0-32"
+                            },
+                            "usbutils": {
+                                "type": "dpkg",
+                                "version": "1:019-1"
+                            },
+                            "user-setup": {
+                                "type": "dpkg",
+                                "version": "1.109"
+                            },
+                            "util-linux": {
+                                "type": "dpkg",
+                                "version": "2.42.4-1"
+                            },
+                            "util-linux-extra": {
+                                "type": "dpkg",
+                                "version": "2.42.4-1"
+                            },
+                            "uuid-runtime": {
+                                "type": "dpkg",
+                                "version": "2.42.4-1"
+                            },
+                            "vim-common": {
+                                "type": "dpkg",
+                                "version": "2:9.2.0858-1"
+                            },
+                            "vim-tiny": {
+                                "type": "dpkg",
+                                "version": "2:9.2.0858-1+b1"
+                            },
+                            "vitetris": {
+                                "type": "dpkg",
+                                "version": "0.59.1-3"
+                            },
+                            "vlan": {
+                                "type": "dpkg",
+                                "version": "2.0.5+nmu3"
+                            },
+                            "w3m": {
+                                "type": "dpkg",
+                                "version": "0.5.3+git20230121-2.3"
+                            },
+                            "wakeonlan": {
+                                "type": "dpkg",
+                                "version": "0.42-6"
+                            },
+                            "wget": {
+                                "type": "dpkg",
+                                "version": "1.25.0-3"
+                            },
+                            "whiptail": {
+                                "type": "dpkg",
+                                "version": "0.52.25-2+b2"
+                            },
+                            "whois": {
+                                "type": "dpkg",
+                                "version": "5.6.6"
+                            },
+                            "wipe": {
+                                "type": "dpkg",
+                                "version": "0.24-11"
+                            },
+                            "wireless-regdb": {
+                                "type": "dpkg",
+                                "version": "2026.09.03-1"
+                            },
+                            "wireless-tools": {
+                                "type": "dpkg",
+                                "version": "30~pre9-23"
+                            },
+                            "wpasupplicant": {
+                                "type": "dpkg",
+                                "version": "2:2.11-10"
+                            },
+                            "xfsprogs": {
+                                "type": "dpkg",
+                                "version": "7.2.0-1"
+                            },
+                            "xkb-data": {
+                                "type": "dpkg",
+                                "version": "2.48-1"
+                            },
+                            "xorriso": {
+                                "type": "dpkg",
+                                "version": "1.5.8.pl02-2"
+                            },
+                            "xxd": {
+                                "type": "dpkg",
+                                "version": "2:9.2.0858-1+b1"
+                            },
+                            "xxhash": {
+                                "type": "dpkg",
+                                "version": "0.8.3-2+b2"
+                            },
+                            "xz-utils": {
+                                "type": "dpkg",
+                                "version": "5.8.5-1"
+                            },
+                            "zerofree": {
+                                "type": "dpkg",
+                                "version": "1.1.1-1+b1"
+                            },
+                            "zfs-fuse": {
+                                "type": "dpkg",
+                                "version": "0.7.0-33"
+                            },
+                            "zip": {
+                                "type": "dpkg",
+                                "version": "3.0-16"
+                            },
+                            "zlib1g": {
+                                "type": "dpkg",
+                                "version": "1:1.3.dfsg+really1.3.2-4"
+                            },
+                            "zstd": {
+                                "type": "dpkg",
+                                "version": "1.6.0+dfsg-0.4"
+                            }
+                        }
+                    }
+                },
+                "codename": "Fond du Lac",
+                "date": "2026-12-22",
+                "name": "Finnix 252"
+            }
+        }
+    }
+}
