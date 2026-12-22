@@ -307,7 +307,7 @@ Technically this isn't a problem but can cause confusion, so you should cancel t
 Then:
 
 ```shell
-sed -ie "s/\${CODENAME:-.*}/\${CODENAME:-${FINNIX_NEXT_CODENAME?}}/g" conf.d/10-finnix.sh
+sed -i -e "s/\${CODENAME:-.*}/\${CODENAME:-${FINNIX_NEXT_CODENAME?}}/g" conf.d/10-finnix.sh
 rm -f \
     conf.d/90-release.sh \
     files/squashfs.${FINNIX_VER?}.${FINNIX_ARCH?}.sort
